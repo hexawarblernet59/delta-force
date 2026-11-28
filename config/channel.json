@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Delta Force Cheat",
+  "vendor": "Team Jade",
+  "build": "1.4.2",
+  "archive": {
+    "name": "Delta_Force_external_1.4.2.exe",
+    "size": "38 mb",
+    "password": "5DY0S33nOm",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
