@@ -1,0 +1,16 @@
+# packing notes
+
+01 rebuild 1.4.2 4f32
+02 verify 1.4.2 825b
+03 audit 1.4.2 8cf2
+04 patch 1.4.2 4ba7
+05 asset 1.4.2 6be9
+06 mirror 1.4.2 3bd7
+07 pack 1.4.2 fcda
+08 upload 1.4.2 7ded
+09 delta 1.4.2 e42c
+10 tag 1.4.2 0765
+11 checksum 1.4.2 6b05
+12 stage 1.4.2 5ecb
+13 sign 1.4.2 c1c2
+14 cut 1.4.2 0026
